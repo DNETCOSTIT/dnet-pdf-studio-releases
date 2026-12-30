@@ -1,41 +1,43 @@
-# DNET PDF Studio — wydania / releases
+# DNET PDF Studio — beta demonstracyjna
 
-Publiczny punkt dystrybucji **DNET PDF Studio** — komercyjnego edytora PDF
-i kreatora dokumentów (produkt ekosystemu [DNET-TECH](https://dnet-tech.pl)).
+Wersja próbna programu do plików PDF, dla Windows i Maca. Działa bez ograniczeń przez **14 dni** od pierwszego uruchomienia. Potem nadal można otwierać i drukować pliki, a zapis wymaga licencji.
 
-> Kod źródłowy aplikacji pozostaje prywatny. To repozytorium zawiera wyłącznie
-> gotowe instalatory i metadane auto-aktualizacji.
+To repozytorium zawiera tylko instalatory i instrukcję. Kod źródłowy programu nie jest publikowany.
 
-## Pobierz najnowszą wersję
+## Pobierz
 
 ➡️ **[Najnowsze wydanie](https://github.com/DNETCOSTIT/dnet-pdf-studio-releases/releases/latest)**
 
-- `DNET-PDF-Studio-Setup.exe` — instalator dla Windows 10/11 (64-bit)
-- `DNET-PDF-Studio_*_aarch64.dmg` — wersja dla Maca z układem Apple (M1 lub nowszy), macOS 12 lub nowszy
-- `latest.json`, `*_x64-setup.exe`, `*.sig` — pliki wbudowanego auto-updatera (Tauri)
+| Komputer | Plik |
+|---|---|
+| Windows 10 lub 11 (64-bit) | `DNET-PDF-Studio-Setup.exe` |
+| Mac z układem Apple (M1 lub nowszy), macOS 12 lub nowszy | `DNET-PDF-Studio_…_aarch64.dmg` |
 
-## Status
+Pozostałe pliki wydania służą aktualizacjom programu i nie trzeba ich pobierać.
 
-🧪 **Beta** — wydania testowe. Okres próbny trwa 14 dni od pierwszego uruchomienia;
-po nim podgląd i druk działają dalej, a zapis wymaga licencji.
+## Instalacja w Windows
 
-Programy nie mają jeszcze płatnego podpisu wydawcy, więc system ostrzeże przy
-pierwszym uruchomieniu:
+1. Uruchom `DNET-PDF-Studio-Setup.exe`.
+2. Jeśli Windows pokaże ostrzeżenie o nieznanym wydawcy, wybierz **Więcej informacji → Uruchom mimo to**. Program nie ma jeszcze płatnego podpisu wydawcy.
+3. Przejdź przez instalację i otwórz **DNET PDF Studio** z menu Start.
 
-- **Windows** („Nieznany wydawca”): **Więcej informacji → Uruchom mimo to**.
-- **Mac**: spróbuj otworzyć program, a potem **Ustawienia systemowe → Prywatność
-  i ochrona → Otwórz mimo to**.
+Nowsze wersje: **Preferencje → O programie → Sprawdź aktualizacje**.
 
-Wcześniej możesz porównać sumę SHA-256 pliku z sumą w opisie wydania.
+## Instalacja na Macu
 
-## Auto-aktualizacje
+1. Otwórz plik `.dmg` i przeciągnij program do folderu **Aplikacje**.
+2. Uruchom go. Jeśli Mac go zablokuje, wejdź w **Ustawienia systemowe → Prywatność i ochrona** i wybierz **Otwórz mimo to**.
 
-Wersja dla Windows sprawdza aktualizacje przez to repozytorium (Preferencje → O programie
-→ Sprawdź aktualizacje). Aktualizacje są podpisane kluczem Ed25519 (niezależnie
-od certyfikatu SmartScreen).
+Nowszą wersję na Maca pobierz z tej strony i zainstaluj tak samo.
 
-## Kontakt
+## Dobrze wiedzieć
 
-📧 kontakt@dnet-tech.pl · 🌐 [dnet-tech.pl](https://dnet-tech.pl)
+- Funkcje AI są opcjonalne i wymagają własnego klucza Anthropic.
+- To wersja testowa, więc pracuj na kopiach ważnych dokumentów.
+- Sumę SHA-256 pobranego pliku możesz porównać z sumą w opisie wydania.
 
-DNET TECHNOLOGIES sp. z o.o. · KRS 0001282960 · NIP 7394043436
+## Zgłaszanie problemów
+
+W programie: **Preferencje → O programie → Zgłoś problem** albo e-mail: kontakt@dnet-tech.pl
+
+DNET TECHNOLOGIES sp. z o.o. · KRS 0001282960 · NIP 7394043436 · [dnet-tech.pl](https://dnet-tech.pl)
